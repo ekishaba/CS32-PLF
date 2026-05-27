@@ -13,3 +13,6 @@ setup.md
 
 # allow student-facing files
 !Worksheets/
+
+# disallow in development folder
+development/
